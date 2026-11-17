@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img">
+  <rect width="1200" height="675" fill="#f8faf6"/>
+  <text x="70" y="80" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#1a1a1a">From hours of disruption to seconds of response</text>
+  <g font-family="Arial, sans-serif">
+    <text x="70" y="190" font-size="24" font-weight="700" fill="#8c3a2c">Manual incident response</text>
+    <line x1="70" y1="245" x2="1110" y2="245" stroke="#d9b2aa" stroke-width="12"/>
+    <g fill="#8c3a2c"><circle cx="110" cy="245" r="18"/><circle cx="410" cy="245" r="18"/><circle cx="740" cy="245" r="18"/><circle cx="1070" cy="245" r="18"/></g>
+    <g font-size="18" fill="#626262" text-anchor="middle"><text x="110" y="290">Alert</text><text x="410" y="290">Engineer responds</text><text x="740" y="290">Root cause found</text><text x="1070" y="290">Service restored</text></g>
+    <text x="70" y="390" font-size="24" font-weight="700" fill="#3b6d11">Autonomous incident response</text>
+    <line x1="70" y1="445" x2="660" y2="445" stroke="#a7ca87" stroke-width="12"/>
+    <g fill="#3b6d11"><circle cx="110" cy="445" r="18"/><circle cx="280" cy="445" r="18"/><circle cx="450" cy="445" r="18"/><circle cx="620" cy="445" r="18"/></g>
+    <g font-size="18" fill="#626262" text-anchor="middle"><text x="110" y="490">Detect</text><text x="280" y="490">Correlate</text><text x="450" y="490">Diagnose</text><text x="620" y="490">Fix</text></g>
+    <rect x="780" y="390" width="330" height="130" rx="24" fill="#3b6d11"/><text x="945" y="445" font-size="26" font-weight="700" fill="#fff" text-anchor="middle">Recovery in seconds</text><text x="945" y="482" font-size="18" fill="#eaf3de" text-anchor="middle">Less downtime. Less revenue loss.</text>
+  </g>
+</svg>

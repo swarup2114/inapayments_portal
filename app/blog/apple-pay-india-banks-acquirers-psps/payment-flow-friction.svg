@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img">
+  <rect width="1600" height="900" fill="#f2f7ed"/>
+  <text x="90" y="110" font-family="Arial, sans-serif" font-size="44" font-weight="700" fill="#1a1a1a">Where legacy gateways create friction</text>
+  <text x="90" y="160" font-family="Arial, sans-serif" font-size="26" fill="#626262">Tap-to-pay flow from device to issuer after a wallet launch</text>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <rect x="90" y="360" width="280" height="170" rx="28" fill="#fff" stroke="#9bbd7e" stroke-width="4"/><text x="230" y="435" font-size="30" font-weight="700" fill="#263c1c">Device</text><text x="230" y="478" font-size="22" fill="#626262">Face ID / Touch ID</text>
+    <rect x="470" y="360" width="280" height="170" rx="28" fill="#fff" stroke="#9bbd7e" stroke-width="4"/><text x="610" y="435" font-size="30" font-weight="700" fill="#263c1c">Terminal</text><text x="610" y="478" font-size="22" fill="#626262">NFC tap</text>
+    <rect x="850" y="360" width="280" height="170" rx="28" fill="#fff" stroke="#e4a94e" stroke-width="6"/><text x="990" y="425" font-size="30" font-weight="700" fill="#263c1c">Legacy gateway</text><text x="990" y="468" font-size="22" fill="#b26b00">Static card logic</text><text x="990" y="500" font-size="22" fill="#b26b00">Token friction</text>
+    <rect x="1230" y="360" width="280" height="170" rx="28" fill="#fff" stroke="#9bbd7e" stroke-width="4"/><text x="1370" y="435" font-size="30" font-weight="700" fill="#263c1c">Issuer</text><text x="1370" y="478" font-size="22" fill="#626262">Authorization</text>
+    <path d="M370 445h100M750 445h100M1130 445h100" stroke="#3b6d11" stroke-width="9" marker-end="url(#a)"/>
+    <rect x="560" y="660" width="860" height="140" rx="30" fill="#3b6d11"/><text x="990" y="720" font-size="32" font-weight="700" fill="#fff">Tokenized payment platform</text><text x="990" y="765" font-size="24" fill="#eaf3de">Dynamic tokens · Device credentials · Lifecycle control</text>
+    <path d="M990 530v130" stroke="#3b6d11" stroke-width="8" marker-end="url(#a)"/>
+  </g>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3 0 6z" fill="#3b6d11"/></marker></defs>
+</svg>

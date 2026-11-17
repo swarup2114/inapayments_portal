@@ -1,0 +1,34 @@
+# inapayments.com llms.txt
+
+- [Merchant Management System](https://inapayments.com/solution/mms-solution): Promotes a centralized platform for merchant onboarding, transaction management, routing, and settlement in payment ecosystems.
+- [L2 and L3 Scheme Certifications](https://inapayments.com/services/l2-and-l3-scheme-certifications): Offers end-to-end certification and engineering support for payment scheme compliance across multiple platforms.
+- [Accelerate Market Entry](https://inapayments.com/blog/accelerate-go-to-market): Promotes fast digital payment product certification through compliance-focused QA and certification services.
+- [Gift & Loyalty Platform](https://inapayments.com/solution/gift-loyalty-solutions): Provides a platform for managing gift card and loyalty programs across various payment ecosystems.
+- [PCI Compliance Services](https://inapayments.com/services/pci-compliance-consultation): Provides PCI compliance consulting to ensure secure payment systems and certifications.
+- [Universal POS Solution](https://inapayments.com/solution/pos-solution): Promote a versatile POS platform supporting multi-device payment integration and customization.
+- [P2P Payment Comparison](https://inapayments.com/blog/comparing-p2p-payment-apps): Compare regional P2P payment systems and technologies to inform users about options worldwide.
+- [AFCS System Overview](https://inapayments.com/solution/afcs-solution): Promote and explain a comprehensive Automated Fare Collection system for integrated multi-modal transit payment solutions.
+- [BNPL Fintech Solutions](https://inapayments.com/blog/buy-now-pay-later): To promote ina Payments' buy now pay later fintech solutions for online merchants.
+- [Contact inaPayments](https://inapayments.com/contact-us): Facilitates contact and inquiries for payment solutions and services offered by inaPayments.
+- [SoftPOS Solution](https://inapayments.com/solution/softpos-solution): Promote and provide details about ina Payments' secure SoftPOS contactless payment platform.
+- [Payment Services](https://inapayments.com/services): Provides payment platform development, certification, and support services to enhance payment ecosystems.
+- [Payment Solutions](https://inapayments.com/solutions): Showcases scalable, secure payment solutions for banks, fintechs, and enterprises across various channels.
+- [Careers at ina Payments](https://inapayments.com/careers): Recruiting payment solutions professionals and promoting career opportunities at ina Payments.
+- [Payment Gateway Solution](https://inapayments.com/solution/payment-gateway-solution): Describe an enterprise payment gateway platform for high-volume digital and UPI payment processing.
+- [UPI Technology Stack](https://inapayments.com/solution/upi-tech-stack-solution): Present a modular UPI payment infrastructure supporting QR, NFC, and credit payments with platform architecture details.
+- [Terminal Management System](https://inapayments.com/solution/tms-solution): Offers a cloud-based platform for centralized terminal management, configuration, and monitoring of diverse POS devices.
+- [Domain Staffing Services](https://inapayments.com/services/domain-staffing): Offers specialized domain staffing services for fintech, banking, and transit sectors to support industry-specific engineering needs.
+- [Payment Solutions Overview](https://inapayments.com): Promote and explain advanced payment solutions and services for financial institutions and merchants.
+- [Digital Wallet Platform](https://inapayments.com/solution/digital-wallet-solution): Provides a secure digital wallet and tokenization platform for seamless, device-bound mobile and web payments.
+- [POS Development & Maintenance](https://inapayments.com/services/pos-app-development-and-maintenance): Offers POS app development, integration, maintenance, and certification services for secure digital payments.
+- [ina Payments Blog](https://inapayments.com/blog): Provides insights and updates on innovative payment technology solutions and industry trends.
+- [ECR Integration Platform](https://inapayments.com/solution/ecr-solution): Provides a platform for secure, standardized ECR and payment device integration in retail environments.
+- [Fintech Software Development](https://inapayments.com/services/custom-fintech-software-development): Provides custom fintech software development services for payments, banking, and financial ecosystems.
+- [Terms and Conditions](https://inapayments.com/terms-conditions): Outlines terms, conditions, and legal guidelines for website usage and content rights.
+- [EMV QR Payment Processing](https://inapayments.com/blog/emv-qr-payment-processing): Explains how PSPs and banks can implement EMV QR for secure, fast, and interoperable digital payments.
+- [Android POS Technology](https://inapayments.com/blog/android-pos): Educate readers on the benefits and features of Android POS systems for modern business transactions.
+- [AI in Fintech Utilities](https://inapayments.com/blog/ai-utility-integration-fintech): Promotes the integration of AI utilities into fintech products to improve efficiency, compliance, and user experience.
+- [BNPL & Credit Platform](https://inapayments.com/solution/bnpl-solution): Offers a unified BNPL and credit platform for seamless merchant checkout financing and transaction management.
+- [Nexo Suite & Platform](https://inapayments.com/solution/nexo-suite-solution): Showcases a modular, ISO 20022-compliant payment processing platform for seamless retail and terminal communication.
+- [Privacy Policy & Solutions](https://inapayments.com/privacy-policy): Outlines privacy policies, legal terms, and payment solutions offered by Inapayments.
+- [ina AbA (Agentic eCommerce Solution) Agentic Brain Assistance](https://inapayments.com/solution/agentic-ecommerce): Provides an orchestration layer for agentic commerce with verified AI-agent identity, machine-readable mandates, payment-rail abstraction, risk controls, and transaction evidence.

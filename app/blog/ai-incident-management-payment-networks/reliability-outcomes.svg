@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img">
+  <rect width="1200" height="675" fill="#f2f7ed"/>
+  <text x="600" y="80" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#1a1a1a">Reliability that supports merchant growth</text>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <circle cx="600" cy="340" r="125" fill="#3b6d11"/><text x="600" y="325" font-size="29" font-weight="700" fill="#fff">Autonomous</text><text x="600" y="362" font-size="29" font-weight="700" fill="#fff">incident</text><text x="600" y="399" font-size="29" font-weight="700" fill="#fff">management</text>
+    <g fill="#fff" stroke="#9bbd7e" stroke-width="3"><rect x="80" y="160" width="300" height="125" rx="22"/><rect x="820" y="160" width="300" height="125" rx="22"/><rect x="80" y="420" width="300" height="125" rx="22"/><rect x="820" y="420" width="300" height="125" rx="22"/></g>
+    <g fill="#263c1c" font-size="24" font-weight="700"><text x="230" y="220">Merchant confidence</text><text x="970" y="220">Faster onboarding</text><text x="230" y="480">SLA compliance</text><text x="970" y="480">Scalable operations</text></g>
+    <g fill="#626262" font-size="17"><text x="230" y="252">Credible uptime and recovery</text><text x="970" y="252">Stable testing and go-live</text><text x="230" y="512">Protect contracts and renewals</text><text x="970" y="512">Grow without matching headcount</text></g>
+    <g stroke="#3b6d11" stroke-width="5"><line x1="380" y1="250" x2="485" y2="295"/><line x1="820" y1="250" x2="715" y2="295"/><line x1="380" y1="480" x2="485" y2="390"/><line x1="820" y1="480" x2="715" y2="390"/></g>
+  </g>
+</svg>

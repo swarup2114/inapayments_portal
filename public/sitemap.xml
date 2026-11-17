@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Main Pages -->
+  <url>
+    <loc>https://inapayments.com/</loc>
+    <lastmod>2026-05-19T17:38:14+00:00</lastmod>
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://inapayments.com/solutions/</loc>
+    <lastmod>2026-05-19T17:38:14+00:00</lastmod>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://inapayments.com/services/</loc>
+    <lastmod>2026-05-19T17:38:14+00:00</lastmod>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://inapayments.com/careers/</loc>
+    <lastmod>2026-05-19T17:38:14+00:00</lastmod>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://inapayments.com/contact-us/</loc>
+    <lastmod>2026-05-19T17:38:14+00:00</lastmod>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://inapayments.com/privacy-policy/</loc>
+    <lastmod>2026-05-19T17:38:14+00:00</lastmod>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://inapayments.com/terms-conditions/</loc>
+    <lastmod>2026-05-19T17:38:14+00:00</lastmod>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Solutions -->
+  <url>
+    <loc>https://inapayments.com/solution/pos-solution/</loc>
+    <lastmod>2026-05-19T17:38:14+00:00</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://inapayments.com/solution/softpos-solution/</loc>
+    <lastmod>2026-05-19T17:38:14+00:00</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://inapayments.com/solution/payment-gateway-solution/</loc>
+    <lastmod>2026-05-19T17:38:14+00:00</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://inapayments.com/solution/upi-tech-stack-solution/</loc>
+    <lastmod>2026-05-19T17:38:14+00:00</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://inapayments.com/solution/tms-solution/</loc>
+    <lastmod>2026-05-19T17:38:14+00:00</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://inapayments.com/solution/mms-solution/</loc>
+    <lastmod>2026-05-19T17:38:14+00:00</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://inapayments.com/solution/nexo-suite-solution/</loc>
+    <lastmod>2026-05-19T17:38:14+00:00</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://inapayments.com/solution/digital-wallet-solution/</loc>
+    <lastmod>2026-05-19T17:38:14+00:00</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://inapayments.com/solution/bnpl-solution/</loc>
+    <lastmod>2026-05-19T17:38:14+00:00</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://inapayments.com/solution/gift-loyalty-solutions/</loc>
+    <lastmod>2026-05-19T17:38:14+00:00</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://inapayments.com/solution/afcs-solution/</loc>
+    <lastmod>2026-05-19T17:38:14+00:00</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://inapayments.com/solution/ecr-solution/</loc>
+    <lastmod>2026-05-19T17:38:14+00:00</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Services -->
+  <url>
+    <loc>https://inapayments.com/services/pos-app-development-and-maintenance/</loc>
+    <lastmod>2026-05-19T17:38:14+00:00</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://inapayments.com/services/l2-and-l3-scheme-certifications/</loc>
+    <lastmod>2026-05-19T17:38:14+00:00</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://inapayments.com/services/custom-fintech-software-development/</loc>
+    <lastmod>2026-05-19T17:38:14+00:00</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://inapayments.com/services/domain-staffing/</loc>
+    <lastmod>2026-05-19T17:38:14+00:00</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://inapayments.com/services/pci-compliance-consultation/</loc>
+    <lastmod>2026-05-19T17:38:14+00:00</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+  <loc>https://inapayments.com/blog/</loc>
+  <changefreq>weekly</changefreq>
+  <priority>0.8</priority>
+</url>
+
+  <!-- Blog Posts -->
+  <url>
+    <loc>https://inapayments.com/blog/accelerate-go-to-market/</loc>
+    <lastmod>2026-05-19T17:38:14+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://inapayments.com/blog/ai-utility-integration-fintech/</loc>
+    <lastmod>2026-05-19T17:38:14+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://inapayments.com/blog/android-pos/</loc>
+    <lastmod>2026-05-19T17:38:14+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://inapayments.com/blog/buy-now-pay-later/</loc>
+    <lastmod>2026-05-19T17:38:14+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://inapayments.com/blog/comparing-p2p-payment-apps/</loc>
+    <lastmod>2026-05-19T17:38:14+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://inapayments.com/blog/emv-qr-payment-processing/</loc>
+    <lastmod>2026-05-19T17:38:14+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://inapayments.com/blog/mpoc/</loc>
+    <lastmod>2026-05-19T17:38:14+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://inapayments.com/blog/npci-merchant-onboarding/</loc>
+    <lastmod>2026-05-19T17:38:14+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://inapayments.com/blog/pci-compliance-certification/</loc>
+    <lastmod>2026-05-19T17:38:14+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://inapayments.com/blog/redefining-upi-infrastructure/</loc>
+    <lastmod>2026-05-19T17:38:14+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://inapayments.com/blog/revolutionizing-financial-services/</loc>
+    <lastmod>2026-05-19T17:38:14+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://inapayments.com/blog/rise-digital-wallets/</loc>
+    <lastmod>2026-05-19T17:38:14+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://inapayments.com/blog/rise-softpos-technology/</loc>
+    <lastmod>2026-05-19T17:38:14+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://inapayments.com/blog/softpos-payment-processing-providers/</loc>
+    <lastmod>2026-05-19T17:38:14+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://inapayments.com/blog/softpos-transforming-payment-solutions/</loc>
+    <lastmod>2026-05-19T17:38:14+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://inapayments.com/blog/streamline-business-payment-solutions/</loc>
+    <lastmod>2026-05-19T17:38:14+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://inapayments.com/blog/universal-pos-architecture/</loc>
+    <lastmod>2026-05-19T17:38:14+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://inapayments.com/blog/unlocking-growth-payments/</loc>
+    <lastmod>2026-05-19T17:38:14+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://inapayments.com/blog/white-label-android-pos/</loc>
+    <lastmod>2026-05-19T17:38:14+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+</urlset>
